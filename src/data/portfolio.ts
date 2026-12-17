@@ -59,7 +59,7 @@ export const profile = {
   location: "Mumbai, India",
   email: "aryan220704@gmail.com",
   /** Your deployed URL — used for SEO, sitemap and social previews. Update after deploying. */
-  siteUrl: "https://aryan-masurkar.vercel.app",
+  siteUrl: "https://aryanmasurkarportfolio.vercel.app",
   /** Place your PDF in /public and keep this path in sync. */
   resume: "/resume.pdf",
   available: true,
