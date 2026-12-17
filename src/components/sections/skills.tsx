@@ -1,4 +1,5 @@
 import { skills } from "@/data/portfolio";
+import { cn } from "@/lib/utils";
 import { Reveal } from "../reveal";
 import { Section, Serif } from "../section";
 
@@ -29,7 +30,18 @@ export function Skills() {
 
       <div className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
         {skills.map((group, i) => (
-          <Reveal key={group.title} delay={(i % 3) * 0.06} className="bg-bg p-7">
+          <Reveal
+            key={group.title}
+            delay={(i % 3) * 0.06}
+            className={cn(
+              "bg-bg p-7",
+              // Stretch the last card so the grid never ends with an empty gap.
+              i === skills.length - 1 && skills.length % 2 === 1 && "sm:col-span-2",
+              i === skills.length - 1 && skills.length % 3 === 1 && "lg:col-span-3",
+              i === skills.length - 1 && skills.length % 3 === 2 && "lg:col-span-2",
+              i === skills.length - 1 && skills.length % 3 === 0 && "lg:col-span-1",
+            )}
+          >
             <h3 className="font-mono text-sm tracking-wider text-accent uppercase">{group.title}</h3>
             <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-2">
               {group.items.map((s) => (

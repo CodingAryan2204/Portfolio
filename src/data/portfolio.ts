@@ -144,11 +144,12 @@ export const projects: Project[] = [
 ];
 
 export const skills: SkillGroup[] = [
-  { title: "Languages", items: ["Python", "Java", "JavaScript", "Solidity", "SQL", "HTML/CSS"] },
+  { title: "Languages", items: ["Python", "Java", "JavaScript", "TypeScript", "Solidity", "SQL", "HTML/CSS"] },
   { title: "AI / ML & Quantum", items: ["scikit-learn", "Qiskit", "Quantum kernel SVM", "Gemini API"] },
-  { title: "Frameworks", items: ["React", "Node.js", "Streamlit", "Hardhat", "ethers.js", "Unity"] },
+  { title: "Web Frameworks", items: ["React", "Next.js", "Tailwind CSS", "Framer Motion", "Node.js", "Streamlit"] },
+  { title: "Blockchain & XR", items: ["Hardhat", "ethers.js", "Ethereum / EVM", "Unity (AR/VR)"] },
   { title: "Databases", items: ["MongoDB", "MySQL", "PostgreSQL"] },
-  { title: "Testing & DevOps", items: ["pytest", "GitHub Actions", "Git", "Vercel"] },
+  { title: "Testing & DevOps", items: ["pytest", "GitHub Actions", "Git / GitHub", "Vercel"] },
   { title: "Design & 3D", items: ["Figma", "Blender", "SolidWorks", "AutoCAD", "Canva"] },
 ];
 
